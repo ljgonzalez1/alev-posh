@@ -1,6 +1,6 @@
 # Alev Oh My Posh Theme
 
-### Port from Oh My Zsh's theme, Alev to Oh My Posh.
+### Port from Oh My Zsh's theme, Alev, to Oh My Posh.
 
 ![Alev theme with nerd fonts](assets/banner.png)
 

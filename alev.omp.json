@@ -1,0 +1,1057 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 4,
+  "final_space": true,
+  "var": {
+    "_ALEV_DARK_THEME": true,
+    "_ALEV_ICON_MODE": "unicode",
+    "_ALEV_UPTIME_ENABLED": false,
+    "nf": {
+      "GIT_BRANCH": "\uf126",
+      "GIT_TAG": "\uf02b",
+      "GIT": "\uf113",
+      "HOME": "\uf114",
+      "FOLDER": "\uf07c",
+      "ROOT": "\uf09c",
+      "GIT_ROOT": "\uf1d3",
+      "SSH": "\uf0c1",
+      "GIT_STAGED": "\uf055",
+      "GIT_CONFLICT": "\uf06a",
+      "GIT_MODIFIED": "\uf044",
+      "GIT_DELETED": "\uf056",
+      "GIT_UNTRACKED": "\uf059",
+      "GIT_AHEAD": "↑",
+      "GIT_BEHIND": "↓",
+      "GIT_GAP": "\u2009",
+      "PYTHON": "\ue73c",
+      "NODEJS": "\ue718",
+      "JAVA": "\ue738",
+      "KOTLIN": "\ue634",
+      "GO": "\ue627",
+      "RUST": "\ue7a8",
+      "DOTNET": "\ue7b2",
+      "RUBY": "\ue739",
+      "PHP": "\ue73d",
+      "LUA": "\ue620",
+      "SWIFT": "\ue755",
+      "DART": "\ue798",
+      "R": "\udb81\udfd4",
+      "TREE_TOP": "╭──",
+      "TREE_MIDDLE": "├──",
+      "TREE_CORNER": "╰",
+      "TREE_DASH": "─",
+      "TREE_ROOT_DASH": "╴",
+      "TREE_VERTICAL": "│",
+      "SEPARATOR": "·",
+      "UPTIME": "\udb86\udee1",
+      "CONTINUATION": "  ├─",
+      "EXIT_OPEN": "【",
+      "EXIT_CLOSE": "】",
+      "PATH_ELLIPSIS": "···",
+      "SUPERSCRIPT": "⁰¹²³⁴⁵⁶⁷⁸⁹",
+      "SUBSCRIPT": "₀₁₂₃₄₅₆₇₈₉",
+      "HOME_ROLE": "HOME_ICON"
+    },
+    "unicode": {
+      "GIT_BRANCH": "⎇",
+      "GIT_TAG": "◇",
+      "GIT": "◇",
+      "HOME": "○",
+      "FOLDER": "○",
+      "ROOT": "#",
+      "GIT_ROOT": "◆",
+      "SSH": "⇌",
+      "GIT_STAGED": "⊕",
+      "GIT_CONFLICT": "!",
+      "GIT_MODIFIED": "◈",
+      "GIT_DELETED": "⊖",
+      "GIT_UNTRACKED": "⊙",
+      "GIT_AHEAD": "↑",
+      "GIT_BEHIND": "↓",
+      "GIT_GAP": "",
+      "PYTHON": "Py",
+      "NODEJS": "Node",
+      "JAVA": "Java",
+      "KOTLIN": "Kt",
+      "GO": "Go",
+      "RUST": "Rs",
+      "DOTNET": ".NET",
+      "RUBY": "Rb",
+      "PHP": "PHP",
+      "LUA": "Lua",
+      "SWIFT": "Swift",
+      "DART": "Dart",
+      "R": "R",
+      "TREE_TOP": "╭──",
+      "TREE_MIDDLE": "├──",
+      "TREE_CORNER": "╰",
+      "TREE_DASH": "─",
+      "TREE_ROOT_DASH": "╴",
+      "TREE_VERTICAL": "│",
+      "SEPARATOR": "·",
+      "UPTIME": "up",
+      "CONTINUATION": "  ├─",
+      "EXIT_OPEN": "【",
+      "EXIT_CLOSE": "】",
+      "PATH_ELLIPSIS": "···",
+      "SUPERSCRIPT": "⁰¹²³⁴⁵⁶⁷⁸⁹",
+      "SUBSCRIPT": "₀₁₂₃₄₅₆₇₈₉",
+      "HOME_ROLE": "HOME_UNICODE_ICON"
+    },
+    "ascii": {
+      "GIT_BRANCH": "",
+      "GIT_TAG": "@",
+      "GIT": "%",
+      "HOME": "~",
+      "FOLDER": ">",
+      "ROOT": "#",
+      "GIT_ROOT": "#",
+      "SSH": "@",
+      "GIT_STAGED": "+",
+      "GIT_CONFLICT": "!",
+      "GIT_MODIFIED": "~",
+      "GIT_DELETED": "-",
+      "GIT_UNTRACKED": "?",
+      "GIT_AHEAD": "^",
+      "GIT_BEHIND": "v",
+      "GIT_GAP": "",
+      "PYTHON": "Py",
+      "NODEJS": "Node",
+      "JAVA": "Java",
+      "KOTLIN": "Kt",
+      "GO": "Go",
+      "RUST": "Rs",
+      "DOTNET": ".NET",
+      "RUBY": "Rb",
+      "PHP": "PHP",
+      "LUA": "Lua",
+      "SWIFT": "Swift",
+      "DART": "Dart",
+      "R": "R",
+      "TREE_TOP": "+--",
+      "TREE_MIDDLE": "|--",
+      "TREE_CORNER": "`",
+      "TREE_DASH": "--",
+      "TREE_ROOT_DASH": "--",
+      "TREE_VERTICAL": "|",
+      "SEPARATOR": "|",
+      "UPTIME": "up",
+      "CONTINUATION": "  |--",
+      "EXIT_OPEN": "[",
+      "EXIT_CLOSE": "]",
+      "PATH_ELLIPSIS": " ... ",
+      "SUPERSCRIPT": "0123456789",
+      "SUBSCRIPT": "0123456789",
+      "HOME_ROLE": "HOME_ICON"
+    }
+  },
+  "palettes": {
+    "template": "{{ if eq (coalesce .Env.__ALEV_DARK_THEME .Env._ALEV_DARK_THEME (toString .Var._ALEV_DARK_THEME)) \"true\" }}dark{{ else }}light{{ end }}{{ with .Env.__ALEV_COLOR_DEPTH }}-{{ . }}{{ end }}",
+    "list": {
+      "dark": {
+        "USER": "#3DAEE9",
+        "HOST": "#00D7AF",
+        "ROOT_USER": "#FF5F00",
+        "ROOT_HOST": "#FF875F",
+        "PATH": "#FFFF00",
+        "PATH_ELLIPSIS": "#FF4500",
+        "TEXT": "#FFFFFF",
+        "TREE": "#FFFFFF",
+        "TREE_MIDDLE_SSH": "#D7FFFF",
+        "TREE_MIDDLE_GIT": "#D7FFFF",
+        "TREE_MIDDLE_FOLDER": "#FFFFEB",
+        "SEPARATOR": "#BFBFBF",
+        "CONTINUATION": "#A0A0A0",
+        "GIT_CLEAN": "#11D116",
+        "GIT_DIRTY": "#FF4377",
+        "GIT_AHEAD": "#5FFF87",
+        "GIT_BEHIND": "#FF875F",
+        "GIT_STAGED": "#5FFF87",
+        "GIT_CONFLICT": "#FF4A4A",
+        "GIT_MODIFIED": "#FFD75F",
+        "GIT_DELETED": "#FF5F5F",
+        "GIT_UNTRACKED": "#87AFFF",
+        "GIT_CORNER": "#AFFFFF",
+        "GIT_DASH": "#87D7FF",
+        "GIT_ICON": "#FFD7AF",
+        "SSH_CORNER": "#AFFFFF",
+        "SSH_DASH": "#87D7FF",
+        "SSH": "#5FAFFF",
+        "FOLDER_CORNER": "#FFFFD7",
+        "FOLDER_DASH": "#FFFF87",
+        "HOME_ICON": "#FFFF00",
+        "HOME_UNICODE_ICON": "#FFFFFF",
+        "FOLDER_ICON": "#D7D700",
+        "PYTHON": "#658CD9",
+        "PYTHON_VIRTUALENV": "#FFD75F",
+        "CONDA": "#3EB049",
+        "NODEJS": "#5FD700",
+        "JAVA": "#F89820",
+        "KOTLIN": "#A97BFF",
+        "GO": "#00ADD8",
+        "RUST": "#DEA584",
+        "DOTNET": "#A17ADC",
+        "RUBY": "#EA6060",
+        "PHP": "#8993BE",
+        "LUA": "#7E7EFF",
+        "SWIFT": "#FA7343",
+        "DART": "#00B4AB",
+        "R": "#5B90D1",
+        "EXIT": "#F15A6B",
+        "UPTIME": "#49B85B",
+        "TIME_IDLE": "#A8A8A8",
+        "TIME_SHORT": "#5FFF87",
+        "TIME_MEDIUM": "#FFD75F",
+        "TIME_LONG": "#FFAF00",
+        "TIME_VERY_LONG": "#FF875F",
+        "TIME_EXTREME": "#FF5F87"
+      },
+      "light": {
+        "USER": "#005A9C",
+        "HOST": "#005F87",
+        "ROOT_USER": "#A13B00",
+        "ROOT_HOST": "#8A3B1A",
+        "PATH": "#7A4700",
+        "PATH_ELLIPSIS": "#FF4500",
+        "TEXT": "#202124",
+        "TREE": "#30363B",
+        "TREE_MIDDLE_SSH": "#3A4A52",
+        "TREE_MIDDLE_GIT": "#3A4A52",
+        "TREE_MIDDLE_FOLDER": "#3E4852",
+        "SEPARATOR": "#606060",
+        "CONTINUATION": "#555D63",
+        "GIT_CLEAN": "#087229",
+        "GIT_DIRTY": "#B00045",
+        "GIT_AHEAD": "#17723D",
+        "GIT_BEHIND": "#A34522",
+        "GIT_STAGED": "#17723D",
+        "GIT_CONFLICT": "#B52222",
+        "GIT_MODIFIED": "#7A4700",
+        "GIT_DELETED": "#B52B32",
+        "GIT_UNTRACKED": "#315F99",
+        "GIT_CORNER": "#435E69",
+        "GIT_DASH": "#17627C",
+        "GIT_ICON": "#6A4526",
+        "SSH_CORNER": "#435E69",
+        "SSH_DASH": "#17627C",
+        "SSH": "#175D9E",
+        "FOLDER_CORNER": "#4C5A69",
+        "FOLDER_DASH": "#2F5F87",
+        "HOME_ICON": "#2F5F87",
+        "HOME_UNICODE_ICON": "#262626",
+        "FOLDER_ICON": "#2F5F87",
+        "PYTHON": "#285AA6",
+        "PYTHON_VIRTUALENV": "#7A4700",
+        "CONDA": "#247035",
+        "NODEJS": "#356B08",
+        "JAVA": "#8F3F00",
+        "KOTLIN": "#6D37B7",
+        "GO": "#00677E",
+        "RUST": "#7A4330",
+        "DOTNET": "#7042A3",
+        "RUBY": "#B52F35",
+        "PHP": "#465887",
+        "LUA": "#4836A8",
+        "SWIFT": "#B74716",
+        "DART": "#006E67",
+        "R": "#285E9C",
+        "EXIT": "#B42D43",
+        "UPTIME": "#176B35",
+        "TIME_IDLE": "#5D5D5D",
+        "TIME_SHORT": "#17723D",
+        "TIME_MEDIUM": "#805A00",
+        "TIME_LONG": "#A04D00",
+        "TIME_VERY_LONG": "#A34522",
+        "TIME_EXTREME": "#B12E55"
+      },
+      "dark-256": {
+        "USER": "74",
+        "HOST": "43",
+        "ROOT_USER": "202",
+        "ROOT_HOST": "209",
+        "PATH": "226",
+        "PATH_ELLIPSIS": "202",
+        "TEXT": "231",
+        "TREE": "231",
+        "TREE_MIDDLE_SSH": "231",
+        "TREE_MIDDLE_GIT": "231",
+        "TREE_MIDDLE_FOLDER": "231",
+        "SEPARATOR": "250",
+        "CONTINUATION": "247",
+        "GIT_CLEAN": "40",
+        "GIT_DIRTY": "204",
+        "GIT_AHEAD": "84",
+        "GIT_BEHIND": "209",
+        "GIT_STAGED": "84",
+        "GIT_CONFLICT": "203",
+        "GIT_MODIFIED": "221",
+        "GIT_DELETED": "203",
+        "GIT_UNTRACKED": "111",
+        "GIT_CORNER": "159",
+        "GIT_DASH": "117",
+        "GIT_ICON": "223",
+        "SSH_CORNER": "159",
+        "SSH_DASH": "117",
+        "SSH": "75",
+        "FOLDER_CORNER": "230",
+        "FOLDER_DASH": "228",
+        "HOME_ICON": "226",
+        "HOME_UNICODE_ICON": "231",
+        "FOLDER_ICON": "184",
+        "PYTHON": "104",
+        "PYTHON_VIRTUALENV": "221",
+        "CONDA": "71",
+        "NODEJS": "76",
+        "JAVA": "208",
+        "KOTLIN": "141",
+        "GO": "38",
+        "RUST": "180",
+        "DOTNET": "140",
+        "RUBY": "203",
+        "PHP": "104",
+        "LUA": "105",
+        "SWIFT": "203",
+        "DART": "37",
+        "R": "74",
+        "EXIT": "203",
+        "UPTIME": "71",
+        "TIME_IDLE": "248",
+        "TIME_SHORT": "84",
+        "TIME_MEDIUM": "221",
+        "TIME_LONG": "214",
+        "TIME_VERY_LONG": "209",
+        "TIME_EXTREME": "204"
+      },
+      "light-256": {
+        "USER": "25",
+        "HOST": "24",
+        "ROOT_USER": "94",
+        "ROOT_HOST": "88",
+        "PATH": "88",
+        "PATH_ELLIPSIS": "202",
+        "TEXT": "235",
+        "TREE": "237",
+        "TREE_MIDDLE_SSH": "237",
+        "TREE_MIDDLE_GIT": "237",
+        "TREE_MIDDLE_FOLDER": "237",
+        "SEPARATOR": "59",
+        "CONTINUATION": "59",
+        "GIT_CLEAN": "22",
+        "GIT_DIRTY": "125",
+        "GIT_AHEAD": "23",
+        "GIT_BEHIND": "94",
+        "GIT_STAGED": "23",
+        "GIT_CONFLICT": "124",
+        "GIT_MODIFIED": "88",
+        "GIT_DELETED": "125",
+        "GIT_UNTRACKED": "60",
+        "GIT_CORNER": "240",
+        "GIT_DASH": "24",
+        "GIT_ICON": "95",
+        "SSH_CORNER": "240",
+        "SSH_DASH": "24",
+        "SSH": "25",
+        "FOLDER_CORNER": "240",
+        "FOLDER_DASH": "24",
+        "HOME_ICON": "24",
+        "HOME_UNICODE_ICON": "235",
+        "FOLDER_ICON": "24",
+        "PYTHON": "25",
+        "PYTHON_VIRTUALENV": "88",
+        "CONDA": "23",
+        "NODEJS": "58",
+        "JAVA": "88",
+        "KOTLIN": "61",
+        "GO": "24",
+        "RUST": "95",
+        "DOTNET": "61",
+        "RUBY": "125",
+        "PHP": "60",
+        "LUA": "61",
+        "SWIFT": "94",
+        "DART": "23",
+        "R": "25",
+        "EXIT": "125",
+        "UPTIME": "22",
+        "TIME_IDLE": "59",
+        "TIME_SHORT": "23",
+        "TIME_MEDIUM": "94",
+        "TIME_LONG": "94",
+        "TIME_VERY_LONG": "94",
+        "TIME_EXTREME": "125"
+      },
+      "dark-8": {
+        "USER": "cyan",
+        "HOST": "cyan",
+        "ROOT_USER": "yellow",
+        "ROOT_HOST": "yellow",
+        "PATH": "yellow",
+        "PATH_ELLIPSIS": "red",
+        "TEXT": "white",
+        "TREE": "white",
+        "TREE_MIDDLE_SSH": "white",
+        "TREE_MIDDLE_GIT": "white",
+        "TREE_MIDDLE_FOLDER": "white",
+        "SEPARATOR": "white",
+        "CONTINUATION": "white",
+        "GIT_CLEAN": "green",
+        "GIT_DIRTY": "red",
+        "GIT_AHEAD": "green",
+        "GIT_BEHIND": "yellow",
+        "GIT_STAGED": "green",
+        "GIT_CONFLICT": "red",
+        "GIT_MODIFIED": "yellow",
+        "GIT_DELETED": "red",
+        "GIT_UNTRACKED": "white",
+        "GIT_CORNER": "white",
+        "GIT_DASH": "white",
+        "GIT_ICON": "white",
+        "SSH_CORNER": "white",
+        "SSH_DASH": "white",
+        "SSH": "cyan",
+        "FOLDER_CORNER": "white",
+        "FOLDER_DASH": "white",
+        "HOME_ICON": "yellow",
+        "HOME_UNICODE_ICON": "white",
+        "FOLDER_ICON": "yellow",
+        "PYTHON": "cyan",
+        "PYTHON_VIRTUALENV": "yellow",
+        "CONDA": "green",
+        "NODEJS": "green",
+        "JAVA": "yellow",
+        "KOTLIN": "white",
+        "GO": "cyan",
+        "RUST": "white",
+        "DOTNET": "white",
+        "RUBY": "yellow",
+        "PHP": "white",
+        "LUA": "white",
+        "SWIFT": "yellow",
+        "DART": "cyan",
+        "R": "cyan",
+        "EXIT": "red",
+        "UPTIME": "green",
+        "TIME_IDLE": "white",
+        "TIME_SHORT": "green",
+        "TIME_MEDIUM": "yellow",
+        "TIME_LONG": "yellow",
+        "TIME_VERY_LONG": "yellow",
+        "TIME_EXTREME": "yellow"
+      },
+      "light-8": {
+        "USER": "blue",
+        "HOST": "blue",
+        "ROOT_USER": "red",
+        "ROOT_HOST": "red",
+        "PATH": "red",
+        "PATH_ELLIPSIS": "red",
+        "TEXT": "black",
+        "TREE": "black",
+        "TREE_MIDDLE_SSH": "black",
+        "TREE_MIDDLE_GIT": "black",
+        "TREE_MIDDLE_FOLDER": "black",
+        "SEPARATOR": "black",
+        "CONTINUATION": "black",
+        "GIT_CLEAN": "green",
+        "GIT_DIRTY": "red",
+        "GIT_AHEAD": "green",
+        "GIT_BEHIND": "red",
+        "GIT_STAGED": "green",
+        "GIT_CONFLICT": "red",
+        "GIT_MODIFIED": "red",
+        "GIT_DELETED": "red",
+        "GIT_UNTRACKED": "blue",
+        "GIT_CORNER": "cyan",
+        "GIT_DASH": "cyan",
+        "GIT_ICON": "red",
+        "SSH_CORNER": "cyan",
+        "SSH_DASH": "cyan",
+        "SSH": "blue",
+        "FOLDER_CORNER": "blue",
+        "FOLDER_DASH": "blue",
+        "HOME_ICON": "blue",
+        "HOME_UNICODE_ICON": "black",
+        "FOLDER_ICON": "blue",
+        "PYTHON": "blue",
+        "PYTHON_VIRTUALENV": "red",
+        "CONDA": "green",
+        "NODEJS": "green",
+        "JAVA": "red",
+        "KOTLIN": "magenta",
+        "GO": "cyan",
+        "RUST": "red",
+        "DOTNET": "magenta",
+        "RUBY": "red",
+        "PHP": "blue",
+        "LUA": "blue",
+        "SWIFT": "red",
+        "DART": "cyan",
+        "R": "blue",
+        "EXIT": "red",
+        "UPTIME": "green",
+        "TIME_IDLE": "black",
+        "TIME_SHORT": "green",
+        "TIME_MEDIUM": "yellow",
+        "TIME_LONG": "yellow",
+        "TIME_VERY_LONG": "red",
+        "TIME_EXTREME": "red"
+      }
+    }
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "alias": "Notice",
+          "style": "plain",
+          "foreground": "p:TEXT",
+          "template": "{{- if and .Executed .Code -}}\n{{- $i := get .Var (coalesce .Env.__ALEV_ICONS .Env._ALEV_ICON_MODE .Var._ALEV_ICON_MODE) | default .Var.ascii -}}\n{{- $what := print \"CODE \" .Code -}}\n{{- if hasPrefix \"SIG\" (reason .Code) }}{{ $what = reason .Code }}{{ end -}}\n<p:EXIT><b>{{ $i.EXIT_OPEN }}EXIT {{ $what }}{{ $i.EXIT_CLOSE }}</b></>\n{{- \"\\n\\n\\n\" -}}\n{{- end -}}"
+        },
+        {
+          "type": "text",
+          "alias": "Line1",
+          "style": "plain",
+          "foreground": "p:TEXT",
+          "template": "{{- define \"digits\" }}{{ range splitList \"\" (first . | toString) }}{{ index (last $) (atoi .) }}{{ end }}{{ end -}}\n{{- $i := get .Var (coalesce .Env.__ALEV_ICONS .Env._ALEV_ICON_MODE .Var._ALEV_ICON_MODE) | default .Var.ascii -}}\n\n{{- /* user, host (or the first line of ~/.box-name) and path */ -}}\n{{- $user := coalesce .UserName .Env.__ALEV_USER \"?\" }}{{ $cTree := \"TREE\" }}{{ $cUser := \"USER\" }}{{ $cHost := \"HOST\" -}}\n{{- if .Root }}{{ $user = \"root\" }}{{ $cTree = \"ROOT_USER\" }}{{ $cUser = \"ROOT_USER\" }}{{ $cHost = \"ROOT_HOST\" }}{{ end -}}\n{{- $host := coalesce (readFile (print .Env.HOME \"/.box-name\") | splitList \"\\n\" | first) (splitList \".\" .HostName | first) -}}\n{{- $path := regexReplaceAll \"[[:cntrl:]]\" .PWD \"?\" }}{{ $before := \"\" }}{{ $after := \"\" -}}\n\n{{- /* git reference and counters */ -}}\n{{- $ref := \"\" }}{{ $cRef := \"GIT_CLEAN\" }}{{ $ahead := 0 }}{{ $behind := 0 }}{{ $counts := list }}{{ $marks := list -}}\n{{- if .Segments.Contains \"Git\" -}}\n  {{- $icon := $i.GIT_BRANCH -}}\n  {{- if .Segments.Git.Detached -}}\n    {{- if ne .Segments.Git.Ref .Segments.Git.ShortHash }}{{ $icon = $i.GIT_TAG }}{{ end -}}\n  {{- else -}}\n    {{- $ahead = .Segments.Git.Ahead }}{{ $behind = .Segments.Git.Behind -}}\n  {{- end -}}\n  {{- $ref = .Segments.Git.Ref }}{{ if $icon }}{{ $ref = print $icon \" \" $ref }}{{ end -}}\n  {{- $counts = append $counts (list \"GIT_STAGED\" (add .Segments.Git.Staging.Added .Segments.Git.Staging.Modified .Segments.Git.Staging.Deleted)) -}}\n  {{- $counts = append $counts (list \"GIT_CONFLICT\" (max .Segments.Git.Staging.Unmerged .Segments.Git.Working.Unmerged)) -}}\n  {{- $counts = append $counts (list \"GIT_MODIFIED\" .Segments.Git.Working.Modified) -}}\n  {{- $counts = append $counts (list \"GIT_DELETED\" (add .Segments.Git.Staging.Deleted .Segments.Git.Working.Deleted)) -}}\n  {{- $counts = append $counts (list \"GIT_UNTRACKED\" .Segments.Git.Working.Untracked) -}}\n  {{- range $counts }}{{ if gt (last .) 0 }}{{ $marks = append $marks . }}{{ $cRef = \"GIT_DIRTY\" }}{{ end }}{{ end -}}\n{{- end -}}\n\n{{- /* system uptime: SS, MM:SS, HH:MM:SS or D:HH:MM:SS */ -}}\n{{- $uptime := \"\" -}}\n{{- if eq (coalesce .Env.__ALEV_UPTIME_ENABLED .Env._ALEV_UPTIME_ENABLED (toString .Var._ALEV_UPTIME_ENABLED)) \"true\" -}}\n  {{- $t := coalesce .Env.__ALEV_UPTIME (readFile \"/proc/uptime\" | splitList \".\" | first) -}}\n  {{- if and (not $t) (regexMatch \"darwin|bsd|dragonfly\" .OS) (stat \"sysctl\") -}}\n    {{- $boot := cmd \"sysctl\" \"-n\" \"kern.boottime\" | regexFind \"[0-9]{9,}\" -}}\n    {{- if $boot }}{{ $t = sub (now | unixEpoch | atoi) (atoi $boot) }}{{ end -}}\n  {{- end -}}\n  {{- if $t -}}\n    {{- $s := int $t }}{{ $m := div $s 60 }}{{ $h := div $s 3600 }}{{ $d := div $s 86400 -}}\n    {{- $uptime = printf \"%02d\" (mod $s 60) -}}\n    {{- if $m }}{{ $uptime = printf \"%02d:%s\" (mod $m 60) $uptime }}{{ end -}}\n    {{- if $h }}{{ $uptime = printf \"%02d:%s\" (mod $h 24) $uptime }}{{ end -}}\n    {{- if $d }}{{ $uptime = printf \"%d:%s\" $d $uptime }}{{ end -}}\n  {{- end -}}\n{{- end -}}\n\n{{- /* duration; an empty Enter keeps the previous one (__ALEV_LAST_MS) */ -}}\n{{- $took := \"\" }}{{ $cTook := \"TIME_IDLE\" -}}\n{{- if .Segments.Contains \"Took\" -}}\n  {{- $ms := .Segments.Took.Ms -}}\n  {{- if not .Executed }}{{ $ms = .Env.__ALEV_LAST_MS | default \"0\" | atoi }}{{ end -}}\n  {{- if ge $ms 3600000 }}{{ $cTook = \"TIME_EXTREME\" -}}\n  {{- else if ge $ms 600000 }}{{ $cTook = \"TIME_VERY_LONG\" -}}\n  {{- else if ge $ms 60000 }}{{ $cTook = \"TIME_LONG\" -}}\n  {{- else if ge $ms 10000 }}{{ $cTook = \"TIME_MEDIUM\" -}}\n  {{- else if ge $ms 1000 }}{{ $cTook = \"TIME_SHORT\" }}{{ end -}}\n  {{- if lt $ms 60000 -}}\n    {{- $took = printf \"%.2fs\" (divf $ms 1000) }}{{ if eq $took \"60.00s\" }}{{ $took = \"1m0s\" }}{{ end -}}\n  {{- else -}}\n    {{- $s := div $ms 1000 }}{{ $h := div $s 3600 }}{{ $d := div $s 86400 -}}\n    {{- $took = printf \"%dm%ds\" (mod (div $s 60) 60) (mod $s 60) -}}\n    {{- if $h }}{{ $took = printf \"%dh%s\" (mod $h 24) $took }}{{ end -}}\n    {{- if $d }}{{ $took = printf \"%dd%s\" $d $took }}{{ end -}}\n  {{- end -}}\n{{- end -}}\n\n{{- $ssh := and .Root (or .Env.SSH_CONNECTION .Env.SSH_CLIENT .Env.SSH_TTY) -}}\n\n{{- /* fit the terminal: drop the duration, then the uptime, then the middle of the path */ -}}\n{{- $cols := .Env.__ALEV_COLUMNS | default \"0\" | atoi -}}\n{{- if gt $cols 0 -}}\n  {{- $fixed := print $i.TREE_TOP $user \" at \" $host \" in \" -}}\n  {{- if $ref }}{{ $fixed = print $fixed \" on \" $ref }}{{ end -}}\n  {{- if or $ahead $behind }}{{ $fixed = print $fixed \"  \" }}{{ end -}}\n  {{- if $ahead }}{{ $fixed = print $fixed \"^\" $ahead }}{{ end -}}\n  {{- if $behind }}{{ $fixed = print $fixed \"v\" $behind }}{{ end -}}\n  {{- if $marks }}{{ $fixed = print $fixed \" \" }}{{ end -}}\n  {{- range $marks }}{{ $fixed = print $fixed \" \" (index $i (first .)) $i.GIT_GAP (last .) }}{{ end -}}\n  {{- if $ssh }}{{ $fixed = print $fixed \" · over SSH\" }}{{ end -}}\n  {{- $room := sub (max 1 (sub $cols 2)) (len (splitList \"\" $fixed)) -}}\n  {{- $wPath := len (splitList \"\" $path) }}{{ $wUptime := 0 }}{{ $wTook := 0 -}}\n  {{- if $uptime }}{{ $wUptime = add 4 (len $uptime) (len (splitList \"\" $i.UPTIME)) }}{{ end -}}\n  {{- if $took }}{{ $wTook = add 8 (len $took) }}{{ end -}}\n  {{- if gt (add $wPath $wUptime $wTook) $room }}{{ $took = \"\" }}{{ end -}}\n  {{- if gt (add $wPath $wUptime) $room }}{{ $uptime = \"\" }}{{ end -}}\n\n  {{- /* omit the smallest and most centered run of folders that makes it fit; keep ~ or / and the last one */ -}}\n  {{- $dirs := splitList \"/\" $path }}{{ $root := print (first $dirs) \"/\" }}{{ $dirs = rest $dirs }}{{ $n := len $dirs -}}\n  {{- if and (gt $wPath $room) (gt $n 1) -}}\n    {{- $ends := list 0 }}{{ range $dirs }}{{ $ends = append $ends (add (last $ends) (len (splitList \"\" .))) }}{{ end -}}\n    {{- $extra := add $wPath 1 (len (splitList \"\" $i.PATH_ELLIPSIS)) -}}\n    {{- $fit := list }}{{ $narrow := list 0 0 $wPath 0 -}}\n    {{- range $size := untilStep 1 $n 1 -}}\n      {{- if not $fit -}}\n        {{- range $from := until (int (sub $n $size)) -}}\n          {{- $to := add $from $size | int -}}\n          {{- $width := sub (add $extra (index $ends $from)) (add $size (index $ends $to)) -}}\n          {{- $skew := sub (add $from $to) $n }}{{ if lt $skew 0 }}{{ $skew = mul $skew -1 }}{{ end -}}\n          {{- $try := list $from $to $width $skew -}}\n          {{- if lt $width $wPath -}}\n            {{- $same := and (eq $width (index $narrow 2)) (eq $size (sub (index $narrow 1) (index $narrow 0))) -}}\n            {{- if or (lt $width (index $narrow 2)) (and $same (lt $skew (index $narrow 3))) }}{{ $narrow = $try }}{{ end -}}\n            {{- if le $width $room -}}\n              {{- if not $fit }}{{ $fit = $try -}}\n              {{- else if lt $skew (index $fit 3) }}{{ $fit = $try -}}\n              {{- else if and (eq $skew (index $fit 3)) (gt $width (index $fit 2)) }}{{ $fit = $try }}{{ end -}}\n            {{- end -}}\n          {{- end -}}\n        {{- end -}}\n      {{- end -}}\n    {{- end -}}\n    {{- if not $fit }}{{ $fit = $narrow }}{{ end -}}\n    {{- if index $fit 1 -}}\n      {{- $before = print $root (slice $dirs 0 (index $fit 0) | join \"/\") }}{{ if index $fit 0 }}{{ $before = print $before \"/\" }}{{ end -}}\n      {{- $after = print \"/\" (slice $dirs (index $fit 1) | join \"/\") -}}\n    {{- end -}}\n  {{- end -}}\n{{- end -}}\n\n{{- /* draw */ -}}\n<p:{{ $cTree }}>{{ $i.TREE_TOP }}</><p:{{ $cUser }}><b>{{ $user }}</b></><p:TEXT> at </><p:{{ $cHost }}><b>{{ $host }}</b></><p:TEXT> in </>\n{{- if $after -}}\n  <p:PATH><b>{{ $before }}</b></><p:PATH_ELLIPSIS><b>{{ $i.PATH_ELLIPSIS }}</b></><p:PATH><b>{{ $after }}</b></>\n{{- else -}}\n  <p:PATH><b>{{ $path }}</b></>\n{{- end -}}\n{{- if $ref -}}\n  {{- $super := splitList \"\" $i.SUPERSCRIPT }}{{ $sub := splitList \"\" $i.SUBSCRIPT -}}\n  <p:TEXT> on </><p:{{ $cRef }}><b>{{ $ref }}</b></>\n  {{- if or $ahead $behind }}  {{ end -}}\n  {{- if $ahead }}<p:GIT_AHEAD>{{ $i.GIT_AHEAD }}{{ template \"digits\" (list $ahead $super) }}</>{{ end -}}\n  {{- if $behind }}<p:GIT_BEHIND>{{ $i.GIT_BEHIND }}{{ template \"digits\" (list $behind $sub) }}</>{{ end -}}\n  {{- if $marks }} {{ end -}}\n  {{- range $marks }} <p:{{ first . }}>{{ index $i (first .) }}{{ $i.GIT_GAP }}{{ template \"digits\" (list (last .) $super) }}</>{{ end -}}\n{{- end -}}\n{{- if $uptime }}<p:SEPARATOR> {{ $i.SEPARATOR }} </><p:UPTIME>{{ $uptime }}</><p:TEXT> {{ $i.UPTIME }}</>{{ end -}}\n{{- if $took }}<p:SEPARATOR> {{ $i.SEPARATOR }} </><p:TEXT>took </><p:{{ $cTook }}>{{ $took }}</>{{ end -}}\n{{- if $ssh }}<p:SEPARATOR> {{ $i.SEPARATOR }} </><p:TEXT>over </><p:SSH>SSH</>{{ end -}}"
+        },
+        {
+          "type": "git",
+          "alias": "Git",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Line1 */}}",
+          "options": {
+            "untracked_modes": {
+              "*": "all"
+            },
+            "ignore_submodules": {
+              "*": "all"
+            }
+          }
+        },
+        {
+          "type": "executiontime",
+          "alias": "Took",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Line1 */}}",
+          "options": {
+            "always_enabled": true
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "alias": "Using",
+          "style": "plain",
+          "foreground": "p:TEXT",
+          "template": "{{- $i := get .Var (coalesce .Env.__ALEV_ICONS .Env._ALEV_ICON_MODE .Var._ALEV_ICON_MODE) | default .Var.ascii -}}\n{{- $items := list -}}\n\n{{- /* active Conda environment and virtualenv; parentheses when the virtualenv was built on that Conda */ -}}\n{{- $venv := \"\" -}}\n{{- if .Env.VIRTUAL_ENV -}}\n  {{- $venv = coalesce (readFile (print .Env.VIRTUAL_ENV \"/__name__\") | splitList \"\\n\" | first) (base .Env.VIRTUAL_ENV) -}}\n  {{- if eq $venv \"__\" }}{{ $venv = base (dir .Env.VIRTUAL_ENV) }}{{ end -}}\n{{- end -}}\n{{- $env := list -}}\n{{- if .Env.CONDA_PREFIX -}}\n  {{- $env = append $env (list \"CONDA\" (print $i.PYTHON \" \" (base (coalesce .Env.CONDA_DEFAULT_ENV .Env.CONDA_PREFIX)))) -}}\n  {{- if and $venv (contains .Env.CONDA_PREFIX (readFile (print .Env.VIRTUAL_ENV \"/pyvenv.cfg\"))) -}}\n    {{- $env = append $env (list \"PYTHON_VIRTUALENV\" (print \"(\" $venv \")\")) }}{{ $venv = \"\" -}}\n  {{- else if $venv -}}\n    {{- $env = append $env (list \"SEPARATOR\" $i.SEPARATOR) -}}\n  {{- end -}}\n{{- end -}}\n{{- if $venv }}{{ $env = append $env (list \"PYTHON\" $i.PYTHON) }}{{ $env = append $env (list \"PYTHON_VIRTUALENV\" $venv) }}{{ end -}}\n{{- if $env }}{{ $items = append $items $env }}{{ end -}}\n\n{{- /* runtimes, in display order; an empty version means the runtime could not be queried */ -}}\n{{- $found := list -}}\n{{- if .Segments.Contains \"NODEJS\" -}}\n  {{- /* a stray ~/package.json does not turn every folder below it into a Node.js project */ -}}\n  {{- $node := true }}{{ $home := .Env.HOME }}{{ $dir := .AbsolutePWD -}}\n  {{- if and .Segments.NODEJS.InProjectDir (readFile (print $home \"/package.json\")) -}}\n    {{- $node = false -}}\n    {{- range until 40 -}}\n      {{- if and (not $node) (hasPrefix (print $home \"/\") $dir) }}{{ $node = readFile (print $dir \"/package.json\") }}{{ $dir = dir $dir }}{{ end -}}\n    {{- end -}}\n  {{- end -}}\n  {{- if $node }}{{ $found = append $found (list \"NODEJS\" .Segments.NODEJS.Full) }}{{ end -}}\n{{- end -}}\n{{- if .Segments.Contains \"JAVA\" }}{{ $found = append $found (list \"JAVA\" .Segments.JAVA.Full) }}{{ end -}}\n{{- if .Segments.Contains \"KOTLIN\" }}{{ $found = append $found (list \"KOTLIN\" .Segments.KOTLIN.Full) }}{{ end -}}\n{{- if .Segments.Contains \"GO\" }}{{ $found = append $found (list \"GO\" .Segments.GO.Full) }}{{ end -}}\n{{- if .Segments.Contains \"RUST\" }}{{ $found = append $found (list \"RUST\" .Segments.RUST.Full) }}{{ end -}}\n{{- if .Segments.Contains \"DOTNET\" }}{{ $found = append $found (list \"DOTNET\" .Segments.DOTNET.Full) }}{{ end -}}\n{{- if .Segments.Contains \"RUBY\" }}{{ $found = append $found (list \"RUBY\" .Segments.RUBY.Full) }}{{ end -}}\n{{- if .Segments.Contains \"PHP\" }}{{ $found = append $found (list \"PHP\" .Segments.PHP.Full) }}{{ end -}}\n{{- if .Segments.Contains \"LUA\" -}}\n  {{- $lua := .Segments.LUA.Full }}{{ $jit := \"\" -}}\n  {{- if .Segments.Contains \"LUAJIT\" }}{{ $jit = .Segments.LUAJIT.Full }}{{ end -}}\n  {{- if $jit }}{{ $jit = print \"LuaJIT v\" $jit }}{{ if $lua }}{{ $jit = print $lua \" / \" $jit }}{{ end }}{{ $lua = $jit }}{{ end -}}\n  {{- $found = append $found (list \"LUA\" $lua) -}}\n{{- end -}}\n{{- if .Segments.Contains \"SWIFT\" }}{{ $found = append $found (list \"SWIFT\" .Segments.SWIFT.Full) }}{{ end -}}\n{{- if .Segments.Contains \"DART\" }}{{ $found = append $found (list \"DART\" .Segments.DART.Full) }}{{ end -}}\n{{- if .Segments.Contains \"R\" }}{{ $found = append $found (list \"R\" .Segments.R.Full) }}{{ end -}}\n{{- range $found -}}\n  {{- $id := first . }}{{ $version := last . }}{{ $icon := index $i $id }}{{ $label := index $.Var.ascii $id }}{{ $text := \"\" -}}\n  {{- if not $version -}}\n    {{- if or (has $id (list \"PHP\" \"LUA\" \"SWIFT\" \"DART\" \"R\")) (and (eq $id \"GO\") (stat \"go\")) }}{{ $text = $icon }}{{ if ne $icon $label }}{{ $text = print $icon \" \" $label }}{{ end }}{{ end -}}\n  {{- else if hasPrefix \"LuaJIT\" $version -}}\n    {{- $text = $version }}{{ if ne $icon $label }}{{ $text = print $icon \" \" $version }}{{ end -}}\n  {{- else -}}\n    {{- $text = print $icon \" \" (ternary \"\" \"v\" (eq $id \"DOTNET\")) $version -}}\n  {{- end -}}\n  {{- if $text }}{{ $items = append $items (list (list $id $text)) }}{{ end -}}\n{{- end -}}\n\n{{- /* tree color: halfway between the first line and the input corner */ -}}\n{{- $cTree := \"TREE_MIDDLE_FOLDER\" -}}\n{{- if .Root }}{{ $cTree = \"ROOT_USER\" -}}\n{{- else if or .Env.SSH_CONNECTION .Env.SSH_CLIENT .Env.SSH_TTY }}{{ $cTree = \"TREE_MIDDLE_SSH\" -}}\n{{- else if .Segments.Contains \"Git\" }}{{ $cTree = \"TREE_MIDDLE_GIT\" }}{{ end -}}\n\n{{- /* draw, wrapping whole items onto extra rows when they do not fit */ -}}\n{{- $max := sub (.Env.__ALEV_COLUMNS | default \"0\" | atoi) 2 }}{{ $used := 10 -}}\n{{- range $n, $item := $items -}}\n  {{- $width := sub (len $item) 1 }}{{ range $item }}{{ $width = add $width (len (splitList \"\" (last .))) }}{{ end -}}\n  {{- if not $n -}}\n    <p:{{ $cTree }}>{{ $i.TREE_MIDDLE }}</><p:TEXT> using </>\n  {{- else if and (gt $max 0) (gt (add $used 3 $width) $max) -}}\n    {{ \"\\n\" }}<p:{{ $cTree }}>{{ $i.TREE_VERTICAL }}</>         {{ $used = 10 -}}\n  {{- else -}}\n    <p:SEPARATOR> {{ $i.SEPARATOR }} </>{{ $used = add $used 3 -}}\n  {{- end -}}\n  {{- range $k, $part := $item }}{{ if $k }} {{ end }}<p:{{ first $part }}>{{ last $part }}</>{{ end -}}\n  {{- $used = add $used $width -}}\n{{- end -}}"
+        },
+        {
+          "type": "node",
+          "alias": "NODEJS",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "package.json",
+              "package-lock.json",
+              "npm-shrinkwrap.json",
+              ".npmrc",
+              ".npmignore",
+              ".nvmrc",
+              ".node-version",
+              "yarn.lock",
+              ".yarnrc",
+              ".yarnrc.yml",
+              ".pnp.cjs",
+              ".pnp.js",
+              ".pnp.loader.mjs",
+              "pnpm-lock.yaml",
+              "pnpm-workspace.yaml",
+              ".pnpmfile.cjs",
+              "bun.lock",
+              "bun.lockb",
+              "bunfig.toml",
+              "vite.config.*",
+              "nuxt.config.*",
+              ".prettierignore",
+              ".prettierrc*",
+              "prettier.config.*",
+              "eslint.config.*",
+              ".eslintrc*",
+              ".eslintignore",
+              "tsconfig*.json",
+              "jsconfig.json"
+            ],
+            "folders": [
+              "node_modules"
+            ],
+            "project_files": [
+              "package.json"
+            ]
+          }
+        },
+        {
+          "type": "java",
+          "alias": "JAVA",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "pom.xml",
+              "mvnw",
+              "mvnw.cmd",
+              "build.gradle",
+              "build.gradle.kts",
+              "settings.gradle",
+              "settings.gradle.kts",
+              "gradle.properties",
+              "gradlew",
+              "gradlew.bat",
+              ".java-version",
+              "build.xml",
+              "ivy.xml",
+              "ivysettings.xml",
+              ".classpath"
+            ],
+            "folders": [
+              ".mvn",
+              ".gradle",
+              "src/main/java",
+              "src/test/java"
+            ],
+            "project_files": [
+              "pom.xml",
+              "mvnw",
+              "gradlew",
+              "build.gradle",
+              "build.gradle.kts",
+              "settings.gradle",
+              "settings.gradle.kts"
+            ]
+          }
+        },
+        {
+          "type": "kotlin",
+          "alias": "KOTLIN",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.kt"
+            ],
+            "folders": [
+              ".kotlin",
+              "src/main/kotlin",
+              "src/test/kotlin",
+              "src/commonMain/kotlin",
+              "src/commonTest/kotlin",
+              "src/jvmMain/kotlin",
+              "src/androidMain/kotlin",
+              "src/iosMain/kotlin",
+              "src/jsMain/kotlin",
+              "src/wasmJsMain/kotlin",
+              "src/nativeMain/kotlin"
+            ],
+            "project_files": [
+              "src/main/kotlin",
+              "src/commonMain/kotlin"
+            ],
+            "tooling": [
+              "declared",
+              "kotlin"
+            ],
+            "tools": [
+              {
+                "name": "declared",
+                "executable": "sh",
+                "args": [
+                  "-c",
+                  "for d in . .. ../.. ../../..; do\n  for f in build.gradle.kts build.gradle settings.gradle.kts settings.gradle gradle.properties gradle/libs.versions.toml .sdkmanrc pom.xml; do cat \"$d/$f\"; done\ndone 2>/dev/null | grep -m1 -oE \"(kotlin\\(\\\"[^\\\"]+\\\"\\)|org\\.jetbrains\\.kotlin[^\\\"' ]*[\\\"']\\)?) +version *\\(?[\\\"'][0-9][0-9A-Za-z.-]*|(^|[^0-9A-Za-z.-])(kotlin\\.version|kotlinVersion|kotlin_version|kotlin) *= *[\\\"']?[0-9][0-9A-Za-z.-]*|<kotlin\\.version>[0-9][0-9A-Za-z.-]*\""
+                ],
+                "regex": "(?P<version>(?P<major>[0-9]+)\\.(?P<minor>[0-9]+)\\.(?P<patch>[0-9]+)([-.][0-9A-Za-z.-]+)?)$"
+              }
+            ]
+          }
+        },
+        {
+          "type": "language",
+          "alias": "GO",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "name": "go-local",
+            "display_mode": "files",
+            "extensions": [
+              "*.go",
+              "go.mod",
+              "go.sum",
+              "go.work",
+              "go.work.sum",
+              ".go-version",
+              ".golangci.*",
+              ".goreleaser.*",
+              "Gopkg.toml",
+              "Gopkg.lock"
+            ],
+            "project_files": [
+              "go.mod",
+              "go.work"
+            ],
+            "tools": [
+              {
+                "name": "go",
+                "executable": "env",
+                "args": [
+                  "GOTOOLCHAIN=local",
+                  "go",
+                  "env",
+                  "GOVERSION"
+                ],
+                "regex": "go(?P<version>(?P<major>[0-9]+)\\.(?P<minor>[0-9]+)(\\.(?P<patch>[0-9]+))?((rc|beta)[0-9]+)?)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "rust",
+          "alias": "RUST",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "Cargo.toml",
+              "Cargo.lock",
+              "rust-toolchain",
+              "rust-toolchain.toml",
+              "rustfmt.toml",
+              ".rustfmt.toml",
+              "clippy.toml",
+              ".clippy.toml",
+              "build.rs"
+            ],
+            "project_files": [
+              "Cargo.toml",
+              "rust-toolchain.toml",
+              "rust-toolchain"
+            ],
+            "tools": [
+              {
+                "name": "rustc",
+                "executable": "env",
+                "args": [
+                  "RUSTUP_AUTO_INSTALL=0",
+                  "rustc",
+                  "--version"
+                ],
+                "regex": "rustc (?P<version>(?P<major>[0-9]+)\\.(?P<minor>[0-9]+)\\.(?P<patch>[0-9]+)(-[0-9A-Za-z.]+)?)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "dotnet",
+          "alias": "DOTNET",
+          "style": "plain",
+          "force": true,
+          "cache": {
+            "duration": "1m",
+            "strategy": "folder"
+          },
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.csproj",
+              "*.csproj.user",
+              "*.sln",
+              "*.slnx",
+              "*.slnf",
+              "*.csx",
+              "*.razor",
+              "*.cshtml",
+              "*.nuspec",
+              "global.json",
+              "Directory.*.props",
+              "Directory.*.targets",
+              "nuget.config",
+              "packages.config",
+              "packages.lock.json",
+              "dotnet-tools.json"
+            ],
+            "project_files": [
+              "global.json",
+              "Directory.Build.props",
+              "Directory.Packages.props"
+            ]
+          }
+        },
+        {
+          "type": "ruby",
+          "alias": "RUBY",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "Gemfile",
+              "Gemfile.lock",
+              "gems.rb",
+              "gems.locked",
+              "*.gemspec",
+              ".ruby-version",
+              ".ruby-gemset",
+              ".rvmrc",
+              "Rakefile",
+              ".rspec",
+              ".rubocop.yml",
+              ".rubocop_todo.yml",
+              ".reek.yml",
+              ".yardopts",
+              "config.ru"
+            ],
+            "folders": [
+              "vendor/bundle"
+            ],
+            "project_files": [
+              "Gemfile",
+              "gems.rb"
+            ],
+            "tooling": [
+              "ruby"
+            ]
+          }
+        },
+        {
+          "type": "php",
+          "alias": "PHP",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.php",
+              "*.phtml",
+              "composer.json",
+              "composer.lock",
+              "composer.phar",
+              "phpunit.xml",
+              "phpunit.xml.dist",
+              "phpstan.neon",
+              "phpstan.neon.dist",
+              "psalm.xml",
+              "psalm.xml.dist",
+              "phpcs.xml",
+              "phpcs.xml.dist",
+              ".php-version",
+              ".user.ini",
+              "php.ini",
+              "artisan",
+              "symfony.lock"
+            ],
+            "folders": [
+              "vendor/composer",
+              "wp-includes",
+              "wp-content"
+            ],
+            "project_files": [
+              "composer.json",
+              "artisan",
+              "wp-config.php"
+            ]
+          }
+        },
+        {
+          "type": "lua",
+          "alias": "LUA",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.lua",
+              "*.rockspec",
+              "luarocks.lock",
+              ".luacheckrc",
+              ".luarc.json",
+              ".luarc.jsonc",
+              ".lua-version",
+              ".luajit-version",
+              ".busted",
+              "stylua.toml",
+              ".stylua.toml"
+            ],
+            "folders": [
+              ".luarocks"
+            ],
+            "project_files": [
+              ".luarc.json",
+              ".luacheckrc"
+            ],
+            "tooling": [
+              "lua"
+            ]
+          }
+        },
+        {
+          "type": "lua",
+          "alias": "LUAJIT",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using, together with LUA */}}",
+          "options": {
+            "extensions": [
+              "*.lua",
+              "*.rockspec",
+              "luarocks.lock",
+              ".luacheckrc",
+              ".luarc.json",
+              ".luarc.jsonc",
+              ".lua-version",
+              ".luajit-version",
+              ".busted",
+              "stylua.toml",
+              ".stylua.toml"
+            ],
+            "folders": [
+              ".luarocks"
+            ],
+            "project_files": [
+              ".luarc.json",
+              ".luacheckrc"
+            ],
+            "tooling": [
+              "luajit"
+            ]
+          }
+        },
+        {
+          "type": "swift",
+          "alias": "SWIFT",
+          "style": "plain",
+          "force": true,
+          "cache": {
+            "duration": "1m",
+            "strategy": "folder"
+          },
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.swift",
+              "Package.resolved",
+              ".swift-version",
+              ".swiftlint.yml",
+              ".swiftlint.yaml",
+              ".swiftformat",
+              ".swift-format"
+            ],
+            "folders": [
+              ".swiftpm"
+            ],
+            "project_files": [
+              "Package.swift"
+            ]
+          }
+        },
+        {
+          "type": "dart",
+          "alias": "DART",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.dart",
+              "pubspec.yaml",
+              "pubspec.lock",
+              "pubspec_overrides.yaml",
+              ".packages",
+              ".dart-version",
+              "analysis_options.yaml",
+              "dart_test.yaml",
+              ".flutter-plugins",
+              ".flutter-plugins-dependencies",
+              ".fvmrc",
+              "flutter_launcher_icons.yaml",
+              "flutter_native_splash.yaml"
+            ],
+            "folders": [
+              ".dart_tool",
+              ".fvm"
+            ],
+            "project_files": [
+              "pubspec.yaml"
+            ]
+          }
+        },
+        {
+          "type": "r",
+          "alias": "R",
+          "style": "plain",
+          "force": true,
+          "template": "{{/* drawn by Using */}}",
+          "options": {
+            "extensions": [
+              "*.R",
+              "*.Rmd",
+              "*.Rproj",
+              "renv.lock",
+              ".Rprofile",
+              ".Renviron",
+              ".Rbuildignore",
+              ".lintr",
+              "_targets.R",
+              "_drake.R",
+              "_bookdown.yml"
+            ],
+            "folders": [
+              ".Rproj.user",
+              "renv",
+              "packrat"
+            ],
+            "project_files": [
+              "renv.lock",
+              ".Rbuildignore"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "alias": "Input",
+          "style": "plain",
+          "foreground": "p:TEXT",
+          "template": "{{- $i := get .Var (coalesce .Env.__ALEV_ICONS .Env._ALEV_ICON_MODE .Var._ALEV_ICON_MODE) | default .Var.ascii -}}\n{{- $git := .Segments.Contains \"Git\" -}}\n{{- if and .Root $git -}}\n  <p:ROOT_USER>{{ $i.TREE_CORNER }}{{ $i.TREE_DASH }}{{ $i.GIT_ROOT }}</>\n{{- else if .Root -}}\n  <p:ROOT_USER>{{ $i.TREE_CORNER }}{{ $i.TREE_ROOT_DASH }}{{ $i.ROOT }}</>\n{{- else if or .Env.SSH_CONNECTION .Env.SSH_CLIENT .Env.SSH_TTY -}}\n  <p:SSH_CORNER>{{ $i.TREE_CORNER }}</><p:SSH_DASH>{{ $i.TREE_DASH }}</><p:SSH>{{ $i.SSH }}</>\n{{- else if $git -}}\n  <p:GIT_CORNER>{{ $i.TREE_CORNER }}</><p:GIT_DASH>{{ $i.TREE_DASH }}</><p:GIT_ICON>{{ $i.GIT }}</>\n{{- else if eq .PWD \"~\" -}}\n  <p:FOLDER_CORNER>{{ $i.TREE_CORNER }}</><p:FOLDER_DASH>{{ $i.TREE_DASH }}</><p:{{ $i.HOME_ROLE }}>{{ $i.HOME }}</>\n{{- else -}}\n  <p:FOLDER_CORNER>{{ $i.TREE_CORNER }}</><p:FOLDER_DASH>{{ $i.TREE_DASH }}</><p:FOLDER_ICON>{{ $i.FOLDER }}</>\n{{- end -}}"
+        }
+      ]
+    }
+  ],
+  "secondary_prompt": {
+    "template": "{{- $i := get .Var (coalesce .Env.__ALEV_ICONS .Env._ALEV_ICON_MODE .Var._ALEV_ICON_MODE) | default .Var.ascii -}}\n<p:CONTINUATION>{{ $i.CONTINUATION }}</>{{ \" \" }}"
+  },
+  "debug_prompt": {
+    "foreground": "p:TEXT",
+    "template": "{{- with .Env.__ALEV_TABLE -}}\n  {{- range $name, $icon := get $.Var . }}<p:TEXT>{{ printf \"%-16s\" (print $name \":\") }}</>[ {{ $icon }} ]{{ \"\\n\" }}{{ end -}}\n{{- else }}[DBG]: {{ end -}}"
+  }
+}
